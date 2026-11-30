@@ -1,0 +1,20 @@
+{"trace_id": "79c356e82b79459b94a1b6cbe9739449", "step": "user", "payload": {"role": "user", "content": "查一下 W001 的采购集中度，time_window 用 latest。"}}
+{"trace_id": "3f7d2a0bae6a492daa6501e35504afb5", "step": "user", "payload": {"role": "user", "content": "查一下 W001 的采购集中度，time_window 用 latest。"}}
+{"trace_id": "bfa2b90430634e0a972be21f8c4b6905", "step": "user", "payload": {"role": "user", "content": "查一下 W001 的采购集中度，time_window 用 latest。"}}
+{"trace_id": "f7d77f9bd2de444f9e082be95a290a85", "step": "user", "payload": {"role": "user", "content": "查一下 W001 的采购集中度，time_window 用 latest。"}}
+{"trace_id": "f7d77f9bd2de444f9e082be95a290a85", "step": "assistant", "payload": {"role": "assistant", "content": "", "tool_calls": [{"id": "call_38a4d59e3d734939adfe23", "type": "function", "function": {"name": "compute_indicator", "arguments": "{\"indicator_id\": \"W001\", \"time_window\": \"latest\"}"}}]}}
+{"trace_id": "f7d77f9bd2de444f9e082be95a290a85", "step": "tool_result", "payload": {"indicator_id": "W001", "name": "采购集中度", "status": "OK", "value": 48.1, "unit": "%", "source": "mock"}}
+{"trace_id": "f7d77f9bd2de444f9e082be95a290a85", "step": "tool_message", "payload": {"indicator_id": "W001", "name": "采购集中度", "status": "OK", "value": 48.1, "unit": "%", "source": "mock"}}
+{"trace_id": "f7d77f9bd2de444f9e082be95a290a85", "step": "assistant", "payload": {"role": "assistant", "content": "W001 采购集中度（latest）为 48.1%。"}}
+{"trace_id": "f7d77f9bd2de444f9e082be95a290a85", "step": "final", "payload": {"content": "W001 采购集中度（latest）为 48.1%。"}}
+{"trace_id": "f7d77f9bd2de444f9e082be95a290a85", "step": "user", "payload": {"role": "user", "content": "查一下 M999 的采购集中度，time_window 用 latest。"}}
+{"trace_id": "f7d77f9bd2de444f9e082be95a290a85", "step": "assistant", "payload": {"role": "assistant", "content": "", "tool_calls": [{"id": "call_b32a6081809e4a0dba53d0", "type": "function", "function": {"name": "compute_indicator", "arguments": "{\"indicator_id\": \"M999\", \"time_window\": \"latest\"}"}}]}}
+{"trace_id": "f7d77f9bd2de444f9e082be95a290a85", "step": "tool_message", "payload": {"error": "INVALID_PARAMETER", "message": "indicator_id 'M999' 不在指标字典中，可用值：W001"}}
+{"trace_id": "f7d77f9bd2de444f9e082be95a290a85", "step": "assistant", "payload": {"role": "assistant", "content": "指标 ID M999 不在系统支持的指标列表中，可用指标为：W001。请确认指标 ID 是否正确。"}}
+{"trace_id": "f7d77f9bd2de444f9e082be95a290a85", "step": "final", "payload": {"content": "指标 ID M999 不在系统支持的指标列表中，可用指标为：W001。请确认指标 ID 是否正确。"}}
+{"trace_id": "f7d77f9bd2de444f9e082be95a290a85", "step": "user", "payload": {"role": "user", "content": "查一下 W001 的采购集中度，time_window 用 latest。"}}
+{"trace_id": "f7d77f9bd2de444f9e082be95a290a85", "step": "assistant", "payload": {"role": "assistant", "content": "", "tool_calls": [{"id": "call_ed439d9d86234f0b8998e2", "type": "function", "function": {"name": "compute_indicator", "arguments": "{\"indicator_id\": \"W001\", \"time_window\": \"latest\"}"}}]}}
+{"trace_id": "f7d77f9bd2de444f9e082be95a290a85", "step": "tool_result", "payload": {"status": "NO_DATA", "value": null, "message": "上游缺数"}}
+{"trace_id": "f7d77f9bd2de444f9e082be95a290a85", "step": "tool_message", "payload": {"status": "NO_DATA", "value": null, "message": "上游缺数"}}
+{"trace_id": "f7d77f9bd2de444f9e082be95a290a85", "step": "assistant", "payload": {"role": "assistant", "content": "W001 的采购集中度数据缺失，上游缺数。"}}
+{"trace_id": "f7d77f9bd2de444f9e082be95a290a85", "step": "final", "payload": {"content": "W001 的采购集中度数据缺失，上游缺数。"}}
